@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInita7d6dbc951a07753b559acbbf88ff282
+class ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe
 {
     public static $files = array (
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -5840,6 +5840,7 @@ class ComposerStaticInita7d6dbc951a07753b559acbbf88ff282
         'PoPWPSchema\\CustomPostMeta\\SchemaHooks\\CustomPostMetaOrderByEnumTypeHookSet' => __DIR__ . '/..' . '/pop-wp-schema/custompostmeta/src/SchemaHooks/CustomPostMetaOrderByEnumTypeHookSet.php',
         'PoPWPSchema\\CustomPostMeta\\TypeResolvers\\InputObjectType\\CustomPostMetaQueryInputObjectTypeResolver' => __DIR__ . '/..' . '/pop-wp-schema/custompostmeta/src/TypeResolvers/InputObjectType/CustomPostMetaQueryInputObjectTypeResolver.php',
         'PoPWPSchema\\CustomPosts\\Constants\\CustomPostOrderBy' => __DIR__ . '/..' . '/pop-wp-schema/customposts/src/Constants/CustomPostOrderBy.php',
+        'PoPWPSchema\\CustomPosts\\Constants\\HookNames' => __DIR__ . '/..' . '/pop-wp-schema/customposts/src/Constants/HookNames.php',
         'PoPWPSchema\\CustomPosts\\Constants\\MutationInputProperties' => __DIR__ . '/..' . '/pop-wp-schema/customposts/src/Constants/MutationInputProperties.php',
         'PoPWPSchema\\CustomPosts\\Enums\\CustomPostStatus' => __DIR__ . '/..' . '/pop-wp-schema/customposts/src/Enums/CustomPostStatus.php',
         'PoPWPSchema\\CustomPosts\\Enums\\NonEnumerableCustomPostStatus' => __DIR__ . '/..' . '/pop-wp-schema/customposts/src/Enums/NonEnumerableCustomPostStatus.php',
@@ -5945,8 +5946,16 @@ class ComposerStaticInita7d6dbc951a07753b559acbbf88ff282
         'PoPWPSchema\\Settings\\Module' => __DIR__ . '/..' . '/pop-wp-schema/settings/src/Module.php',
         'PoPWPSchema\\Settings\\TypeAPIs\\SettingsTypeAPI' => __DIR__ . '/..' . '/pop-wp-schema/settings/src/TypeAPIs/SettingsTypeAPI.php',
         'PoPWPSchema\\Settings\\TypeAPIs\\SettingsTypeAPIInterface' => __DIR__ . '/..' . '/pop-wp-schema/settings/src/TypeAPIs/SettingsTypeAPIInterface.php',
+        'PoPWPSchema\\Site\\ConditionalOnModule\\Categories\\Hooks\\QueryableCategoryTaxonomiesHookSet' => __DIR__ . '/..' . '/pop-wp-schema/site/src/ConditionalOnModule/Categories/Hooks/QueryableCategoryTaxonomiesHookSet.php',
+        'PoPWPSchema\\Site\\ConditionalOnModule\\CustomPosts\\Hooks\\QueryableCustomPostTypesHookSet' => __DIR__ . '/..' . '/pop-wp-schema/site/src/ConditionalOnModule/CustomPosts/Hooks/QueryableCustomPostTypesHookSet.php',
+        'PoPWPSchema\\Site\\ConditionalOnModule\\Tags\\Hooks\\QueryableTagTaxonomiesHookSet' => __DIR__ . '/..' . '/pop-wp-schema/site/src/ConditionalOnModule/Tags/Hooks/QueryableTagTaxonomiesHookSet.php',
+        'PoPWPSchema\\Site\\Constants\\HookNames' => __DIR__ . '/..' . '/pop-wp-schema/site/src/Constants/HookNames.php',
+        'PoPWPSchema\\Site\\Constants\\URLEntityTypes' => __DIR__ . '/..' . '/pop-wp-schema/site/src/Constants/URLEntityTypes.php',
+        'PoPWPSchema\\Site\\FieldResolvers\\ObjectType\\RootGlobalObjectTypeFieldResolver' => __DIR__ . '/..' . '/pop-wp-schema/site/src/FieldResolvers/ObjectType/RootGlobalObjectTypeFieldResolver.php',
         'PoPWPSchema\\Site\\FieldResolvers\\ObjectType\\RootObjectTypeFieldResolver' => __DIR__ . '/..' . '/pop-wp-schema/site/src/FieldResolvers/ObjectType/RootObjectTypeFieldResolver.php',
         'PoPWPSchema\\Site\\Module' => __DIR__ . '/..' . '/pop-wp-schema/site/src/Module.php',
+        'PoPWPSchema\\Site\\Services\\URLToEntityResolver' => __DIR__ . '/..' . '/pop-wp-schema/site/src/Services/URLToEntityResolver.php',
+        'PoPWPSchema\\Site\\Services\\URLToEntityResolverInterface' => __DIR__ . '/..' . '/pop-wp-schema/site/src/Services/URLToEntityResolverInterface.php',
         'PoPWPSchema\\TaxonomyMeta\\Hooks\\TaxonomyMetaOrderByQueryHookSet' => __DIR__ . '/..' . '/pop-wp-schema/taxonomymeta/src/Hooks/TaxonomyMetaOrderByQueryHookSet.php',
         'PoPWPSchema\\TaxonomyMeta\\Module' => __DIR__ . '/..' . '/pop-wp-schema/taxonomymeta/src/Module.php',
         'PoPWPSchema\\TaxonomyMeta\\SchemaHooks\\AddMetaQueryInputFieldsInputObjectTypeHookSet' => __DIR__ . '/..' . '/pop-wp-schema/taxonomymeta/src/SchemaHooks/AddMetaQueryInputFieldsInputObjectTypeHookSet.php',
@@ -6756,9 +6765,9 @@ class ComposerStaticInita7d6dbc951a07753b559acbbf88ff282
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInita7d6dbc951a07753b559acbbf88ff282::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInita7d6dbc951a07753b559acbbf88ff282::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInita7d6dbc951a07753b559acbbf88ff282::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe::$classMap;
 
         }, null, ClassLoader::class);
     }
