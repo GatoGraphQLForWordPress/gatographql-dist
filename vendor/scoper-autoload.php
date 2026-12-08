@@ -29,7 +29,7 @@ if (!function_exists('humbug_phpscoper_expose_class')) {
         }
     }
 }
-humbug_phpscoper_expose_class('ComposerAutoloaderInitee6d8621273e8fc8a3119ab99502edbe', 'GatoExternalPrefixByGatoGraphQL\ComposerAutoloaderInitee6d8621273e8fc8a3119ab99502edbe');
+humbug_phpscoper_expose_class('ComposerAutoloaderInitebc1c4fe79680f985c01ba0320634194', 'GatoExternalPrefixByGatoGraphQL\ComposerAutoloaderInitebc1c4fe79680f985c01ba0320634194');
 humbug_phpscoper_expose_class('ValueError', 'GatoExternalPrefixByGatoGraphQL\ValueError');
 humbug_phpscoper_expose_class('DateInvalidOperationException', 'GatoExternalPrefixByGatoGraphQL\DateInvalidOperationException');
 humbug_phpscoper_expose_class('DateError', 'GatoExternalPrefixByGatoGraphQL\DateError');

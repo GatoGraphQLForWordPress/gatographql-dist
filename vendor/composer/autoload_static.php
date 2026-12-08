@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe
+class ComposerStaticInitebc1c4fe79680f985c01ba0320634194
 {
     public static $files = array (
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -1247,6 +1247,7 @@ class ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe
         'GatoExternalPrefixByGatoGraphQL\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay502Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay502Trait.php',
         'GatoExternalPrefixByGatoGraphQL\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay50Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay50Trait.php',
         'GatoExternalPrefixByGatoGraphQL\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay61Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay61Trait.php',
+        'GatoExternalPrefixByGatoGraphQL\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay62Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay62Trait.php',
         'GatoExternalPrefixByGatoGraphQL\\Symfony\\Component\\Cache\\Traits\\Relay\\SwapdbTrait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/SwapdbTrait.php',
         'GatoExternalPrefixByGatoGraphQL\\Symfony\\Component\\Config\\Builder\\ClassBuilder' => __DIR__ . '/..' . '/symfony/config/Builder/ClassBuilder.php',
         'GatoExternalPrefixByGatoGraphQL\\Symfony\\Component\\Config\\Builder\\ConfigBuilderGenerator' => __DIR__ . '/..' . '/symfony/config/Builder/ConfigBuilderGenerator.php',
@@ -6765,9 +6766,9 @@ class ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitee6d8621273e8fc8a3119ab99502edbe::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitebc1c4fe79680f985c01ba0320634194::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitebc1c4fe79680f985c01ba0320634194::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitebc1c4fe79680f985c01ba0320634194::$classMap;
 
         }, null, ClassLoader::class);
     }

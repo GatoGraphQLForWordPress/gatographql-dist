@@ -295,7 +295,7 @@ trait AbstractAdapterTrait
         if (\is_string($key) && isset($this->ids[$key])) {
             return $this->namespace . $this->namespaceVersion . $this->ids[$key];
         }
-        \assert('' !== CacheItem::validateKey($key));
+        CacheItem::validateKey($key);
         $this->ids[$key] = $key;
         if (\count($this->ids) > 1000) {
             $this->ids = \array_slice($this->ids, 500, null, \true);

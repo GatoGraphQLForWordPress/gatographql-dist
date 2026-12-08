@@ -32,7 +32,9 @@ use GatoExternalPrefixByGatoGraphQL\Symfony\Component\Cache\Traits\Relay\Relay40
 use GatoExternalPrefixByGatoGraphQL\Symfony\Component\Cache\Traits\Relay\Relay50Trait;
 use GatoExternalPrefixByGatoGraphQL\Symfony\Component\Cache\Traits\Relay\Relay502Trait;
 use GatoExternalPrefixByGatoGraphQL\Symfony\Component\Cache\Traits\Relay\Relay61Trait;
+use GatoExternalPrefixByGatoGraphQL\Symfony\Component\Cache\Traits\Relay\Relay62Trait;
 use GatoExternalPrefixByGatoGraphQL\Symfony\Component\Cache\Traits\Relay\SwapdbTrait;
+use GatoExternalPrefixByGatoGraphQL\Symfony\Component\VarExporter\Internal\LazyObjectState;
 use GatoExternalPrefixByGatoGraphQL\Symfony\Component\VarExporter\LazyObjectInterface;
 use GatoExternalPrefixByGatoGraphQL\Symfony\Component\VarExporter\LazyProxyTrait;
 use GatoExternalPrefixByGatoGraphQL\Symfony\Contracts\Service\ResetInterface;
@@ -71,8 +73,15 @@ class RelayProxy extends \GatoExternalPrefixByGatoGraphQL\Relay\Relay implements
     use Relay50Trait;
     use Relay502Trait;
     use Relay61Trait;
+    use Relay62Trait;
     use SwapdbTrait;
     private const LAZY_OBJECT_PROPERTY_SCOPES = [];
+    public static function createLazyProxy(\Closure $initializer, ?self $instance = null) : static
+    {
+        $instance ??= (new \ReflectionClass(static::class))->newInstanceWithoutConstructor();
+        $instance->lazyObjectState = new LazyObjectState($initializer);
+        return $instance;
+    }
     public function close() : bool
     {
         return ($this->lazyObjectState->realInstance ??= ($this->lazyObjectState->initializer)())->close(...\func_get_args());

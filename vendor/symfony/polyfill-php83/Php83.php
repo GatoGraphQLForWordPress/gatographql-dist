@@ -54,6 +54,9 @@ final class Php83
         } catch (\ValueError $e) {
             $errorToTrigger = \sprintf('mb_str_pad(): Argument #5 ($encoding) must be a valid encoding, "%s" given', $encoding);
         }
+        if (null === $errorToTrigger && 1 > ($paddingRequired = $length - \mb_strlen($string, $encoding))) {
+            return $string;
+        }
         if (null === $errorToTrigger && 0 >= ($padStringLength = \mb_strlen($pad_string, $encoding))) {
             $errorToTrigger = 'mb_str_pad(): Argument #3 ($pad_string) must be a non-empty string';
         }
@@ -66,10 +69,6 @@ final class Php83
                 return \false;
             }
             throw new \ValueError($errorToTrigger);
-        }
-        $paddingRequired = $length - \mb_strlen($string, $encoding);
-        if ($paddingRequired < 1) {
-            return $string;
         }
         switch ($pad_type) {
             case \STR_PAD_LEFT:

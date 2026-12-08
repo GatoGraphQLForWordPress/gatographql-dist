@@ -2,6 +2,7 @@
 
 namespace GatoExternalPrefixByGatoGraphQL\GuzzleHttp\Handler;
 
+use GatoExternalPrefixByGatoGraphQL\GuzzleHttp\Psr7;
 use GatoExternalPrefixByGatoGraphQL\GuzzleHttp\Psr7\Response;
 use GatoExternalPrefixByGatoGraphQL\GuzzleHttp\Utils;
 use GatoExternalPrefixByGatoGraphQL\Psr\Http\Message\RequestInterface;
@@ -86,11 +87,10 @@ final class EasyHandle
             unset($headers[$normalizedKeys['content-encoding']]);
             if (isset($normalizedKeys['content-length'])) {
                 $headers['x-encoded-content-length'] = $headers[$normalizedKeys['content-length']];
-                $bodyLength = (int) $this->sink->getSize();
-                if ($bodyLength) {
-                    $headers[$normalizedKeys['content-length']] = [(string) $bodyLength];
-                } else {
-                    unset($headers[$normalizedKeys['content-length']]);
+                foreach (\array_keys($headers) as $name) {
+                    if (Psr7\Utils::caselessEquals((string) $name, 'Content-Length')) {
+                        unset($headers[$name]);
+                    }
                 }
             }
         }
